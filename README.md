@@ -1,8 +1,12 @@
-### Hi, I'm arsnie 👋
+<h3 align="center">Hi, I'm arsnie 👋</h3>
 
-<img src="./skills.svg" width="282" alt="Java · Spring · MySQL · Redis · RabbitMQ · Docker" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsnie/arsnie/fd26ebcb6e540f0220bdf6b845e5b94eb55c575e/intro-dark.svg" />
+    <img width="680" src="https://raw.githubusercontent.com/arsnie/arsnie/fd26ebcb6e540f0220bdf6b845e5b94eb55c575e/intro-light.svg" alt="西安电子科技大学 · 后端开发 · 2029 届 · 中国西安" />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsnie/arsnie/output/snake-dark.svg" />
-  <img width="100%" alt="贪吃蛇沿着我的 GitHub 贡献日历移动" src="https://raw.githubusercontent.com/arsnie/arsnie/output/snake.svg" />
-</picture>
+<p align="center">
+  <img src="./skills.svg" width="282" alt="Java · Spring · MySQL · Redis · RabbitMQ · Docker" />
+</p>
