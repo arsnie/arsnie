@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 44" width="256" height="176" shape-rendering="crispEdges">
+<title>西安的书桌</title>
+<path fill="#5ca5ff" d="M6 6h1v3H6zM5 7h3v1H5zM54 12h1v1h-1zM10 16h1v1h-1z"/>
+<path fill="#ffd580" d="M53 3h2v3h3v2h-3v1h-2V8h-2V5h2zM49 12h1v1h-1zM9 12h1v1H9z"/>
+<path fill="#343e51" d="M4 32h56v2H4zM7 34h3v7H7zM54 34h3v7h-3zM14 6h34v23H14z"/>
+<path fill="#161e2c" d="M15 7h32v20H15zM6 34h52v1H6z"/>
+<path fill="#8696a7" d="M27 29h8v2h-8zM23 31h16v1H23z"/>
+<path fill="#526479" d="M26 29h10v1H26zM19 33h23v1H19zM16 8h30v3H16z"/>
+<path fill="#ff8e83" d="M17 9h1v1h-1z"/><path fill="#ffd580" d="M19 9h1v1h-1z"/>
+<path fill="#54d497" d="M21 9h1v1h-1zM28 14h10v1H28zM24 18h9v1h-9zM35 18h6v1h-6zM27 22h7v1h-7z"/>
+<path fill="#64b5ff" d="M18 14h8v1h-8zM21 18h2v1h-2zM21 22h5v1h-5zM18 25h3v1h-3z"/>
+<path fill="#b692ff" d="M40 14h4v1h-4zM36 22h3v1h-3zM22 25h1v1h-1z"/>
+<path fill="#249956" d="M8 20h1v7H8zM5 21h2v1h1v2H6v-1H5zM9 19h2v2H9z"/>
+<path fill="#70da74" d="M7 18h2v2H7zM9 24v-2h2v-1h2v2h-2v1z"/>
+<path fill="#9664df" d="M5 26h7v2h-1v4H6v-4H5z"/><path fill="#bf9bff" d="M5 26h7v1H5z"/>
+<path fill="#b9c9db" fill-rule="evenodd" d="M49 26h7v1h3v4h-3v1h-7zM56 28v2h2v-2z"/>
+<path fill="#9466da" d="M50 27h5v1h-5z"/><path fill="#e8ad58" d="M51 21h1v3h-1zM54 20h1v3h-1z"/>
+</svg>
